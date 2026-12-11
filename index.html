@@ -1,105 +1,197 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Majida Yehya Shakra - CV</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Majida Shakra — portfolio</title>
+<meta name="description" content="Majida Shakra: computer science graduate building security tools, Python utilities and front-end pages. Founder of Shakra.">
+<style>
+  :root{
+    --bg:#0b0d10; --panel:#12161c; --line:#232a33; --text:#e8edf3; --muted:#93a1b1;
+    --red:#ff3b4e; --teal:#17c3b2; --max:1060px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:10;background:rgba(11,13,16,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .mark{font-weight:800;letter-spacing:.22em;font-size:15px}
+  .mark span{color:var(--red)}
+  nav{display:flex;gap:22px;font-size:14px}
+  nav a{color:var(--muted);text-decoration:none;transition:color .2s}
+  nav a:hover{color:var(--text)}
+  .hero{padding:84px 0 56px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:18px}
+  h1{font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1.06;letter-spacing:-.02em;font-weight:800}
+  h1 em{font-style:normal;color:var(--red)}
+  .lede{margin-top:22px;max-width:56ch;color:var(--muted);font-size:clamp(1rem,2.2vw,1.15rem)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-block;padding:11px 18px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);transition:transform .15s,border-color .2s}
+  .btn:hover{transform:translateY(-1px);border-color:var(--teal)}
+  .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:var(--teal);transform:translateY(-2px)}
+  .card h3{font-size:18px;letter-spacing:-.01em}
+  .card p{color:var(--muted);font-size:14.5px;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:11.5px;letter-spacing:.04em;color:var(--teal);border:1px solid rgba(23,195,178,.3);border-radius:999px;padding:3px 9px}
+  .links{display:flex;gap:16px;font-size:14px;font-weight:600}
+  .links a{text-decoration:none;border-bottom:1px solid transparent}
+  .links a:hover{border-color:var(--red)}
+  .two{display:grid;grid-template-columns:1.35fr 1fr;gap:40px}
+  .two p{color:var(--muted);margin-bottom:14px;max-width:60ch}
+  .two p strong{color:var(--text);font-weight:600}
+  ul.certs{list-style:none;display:grid;gap:10px;font-size:14.5px}
+  ul.certs li{display:flex;gap:10px;color:var(--muted)}
+  ul.certs li::before{content:"";flex:0 0 6px;height:6px;margin-top:9px;border-radius:50%;background:var(--teal)}
+  .contact{display:flex;flex-wrap:wrap;gap:14px}
+  .contact a{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:14.5px}
+  .contact a:hover{border-color:var(--red)}
+  footer{padding:34px 0;color:#68758a;font-size:13px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+  @media (max-width:760px){
+    nav{display:none}
+    .eyebrow{letter-spacing:.1em;font-size:11px}
+    .hero{padding:56px 0 40px}
+    .two{grid-template-columns:1fr;gap:26px}
+    section{padding:48px 0}
+  }
+</style>
 </head>
 <body>
-  <header>
-    <div class="header-content">
-      <h1>Majida Yehya Shakra</h1>
-      <p>Reliable, Outgoing, and Professional</p>
-    </div>
+<header>
+  <div class="wrap bar">
+    <div class="mark">SHAKRA<span>.</span></div>
     <nav>
-      <ul>
-        <li><a href="#about" class="nav-link active">About</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-        <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#certificates" class="nav-link">Certificates</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-      </ul>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <section id="about" class="page active">
-      <h2>About Me</h2>
-      <p>
-        A reliable, outgoing, and professional individual seeking a job with organizations. Providing extensive skills, and a friendly, calm, and confident personality to deliver the best service and build strong relationships with customers.
-      </p>
-    </section>
+<main>
+  <div class="wrap hero">
+    <div class="eyebrow">Computer science · security tools · front-end</div>
+    <h1>I build small tools that<br>make a computer <em>explain itself</em>.</h1>
+    <p class="lede">Majida Shakra. Computer science graduate, finishing an MSc in Financial Engineering. I write security tools, Python utilities and front-end pages, and I run Shakra, a free programming initiative for beginners.</p>
+    <div class="cta">
+      <a class="btn solid" href="#work">See the work</a>
+      <a class="btn" href="https://github.com/shakra000">GitHub</a>
+      <a class="btn" href="mailto:majidayehyashakra@gmail.com">Email me</a>
+    </div>
+  </div>
 
-    <section id="contact" class="page">
-      <h2>Contact</h2>
-      <div class="contact-info">
-        <p><i class="fas fa-envelope"></i> majidayehyashakra@gmail.com</p>
-        <p><i class="fas fa-phone"></i> +961 78936310</p>
-        <p><i class="fab fa-github"></i> <a href="https://github.com/shakra000" target="_blank">github.com/shakra000</a></p>
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Password Generator &amp; Analyzer</h3>
+          <p>Scores a password as you type, estimates crack time against a CPU, a GPU and a rough quantum model, and generates a new one. Runs entirely in the browser.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">security</span></div>
+          <div class="links">
+            <a href="https://shakra000.github.io/PasswordGeneratorAndAnalyzer/">Live demo</a>
+            <a href="https://github.com/shakra000/PasswordGeneratorAndAnalyzer">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Cosmic Explorer</h3>
+          <p>An interactive astronomy page: planet facts, a calculator for your weight and age on other planets, and the numbers that describe the universe.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">canvas</span></div>
+          <div class="links">
+            <a href="https://shakra000.github.io/universe/">Live demo</a>
+            <a href="https://github.com/shakra000/universe">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Shakra Search</h3>
+          <p>A search hub that reads a query and routes you to the right project, built as the front door to everything else here.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">UX</span></div>
+          <div class="links">
+            <a href="https://shakra000.github.io/search-engine/">Live demo</a>
+            <a href="https://github.com/shakra000/search-engine">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Shakra Cafe</h3>
+          <p>An animated landing page: particles, a coffee cup that turns with the cursor, menu cards that tilt in 3D.</p>
+          <div class="tags"><span class="tag">CSS</span><span class="tag">animation</span></div>
+          <div class="links">
+            <a href="https://shakra000.github.io/cafe-2025/">Live demo</a>
+            <a href="https://github.com/shakra000/cafe-2025">Code</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>portmap <span style="color:var(--teal);font-size:12px;letter-spacing:.1em">LINUX TOOL</span></h3>
+          <p>Shows which process is on which port and, more usefully, the folder each one was started from. Reads /proc directly, so it needs no root and no ss or lsof.</p>
+          <div class="tags"><span class="tag">Bash</span><span class="tag">Linux</span><span class="tag">/proc</span></div>
+          <div class="links">
+            <a href="https://github.com/shakra000/shakra-linux-portmap">Code and install line</a>
+          </div>
+        </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="education" class="page">
-      <h2>Education</h2>
-      <div class="degree">
-        <div class="degree-icon"><i class="fas fa-graduation-cap"></i></div>
-        <div class="degree-details">
-          <h3>Bachelor of Science in Computer Science</h3>
-          <p class="date">2021 - 2024</p>
-          <p>University of the People</p>
-        </div>
+  <section id="about">
+    <div class="wrap two">
+      <div>
+        <h2>About</h2>
+        <p>I studied computer science at the <strong>University of the People</strong> and I am finishing an <strong>MSc in Financial Engineering at WorldQuant University</strong>. Most of what I build sits between security and the front end: tools that show you what a system is doing, and pages that make it readable.</p>
+        <p>Since 2021 I have run <strong>Shakra</strong>, a free education initiative for beginners. It started as WhatsApp study groups and now runs on a blog, YouTube and Instagram, in Arabic and English, for people who did not grow up around computers.</p>
+        <p>I am open to remote work in front-end development, Python and technical writing.</p>
       </div>
-      <div class="degree">
-        <div class="degree-icon"><i class="fas fa-graduation-cap"></i></div>
-        <div class="degree-details">
-          <h3>Master of Science in Financial Engineering</h3>
-          <p class="date">2024 - Present</p>
-          <p>World Quant University</p>
-        </div>
+      <div>
+        <h2>What I work with</h2>
+        <ul class="certs">
+          <li>HTML, CSS, JavaScript, responsive layout</li>
+          <li>Python, scripting and small utilities</li>
+          <li>Linux, bash, /proc and the command line</li>
+          <li>Git and GitHub, GitHub Pages</li>
+          <li>Arabic and English, RTL layout</li>
+        </ul>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="certificates" class="page">
+  <section id="certificates">
+    <div class="wrap">
       <h2>Certificates</h2>
-      <div class="certificate-grid">
-        <div class="certificate">Google Data Analytics</div>
-        <div class="certificate">IBM Data Analyst Professional Certificate</div>
-        <div class="certificate">IBM Data Engineering</div>
-        <div class="certificate">Google Cyber Security</div>
-        <div class="certificate">ISC2 Certified in Cyber Security</div>
-        <div class="certificate">IBM Cyber Security Analyst Professional Certificate</div>
-        <div class="certificate">Introduction to Cyber Security by Cisco</div>
-      </div>
-    </section>
+      <ul class="certs" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <li>Google Data Analytics</li>
+        <li>Google Cybersecurity</li>
+        <li>IBM Data Analyst Professional Certificate</li>
+        <li>IBM Data Engineering</li>
+        <li>IBM Cybersecurity Analyst Professional Certificate</li>
+        <li>ISC2 Certified in Cybersecurity course (Coursera)</li>
+        <li>Introduction to Cybersecurity, Cisco</li>
+      </ul>
+      <p style="margin-top:22px;color:var(--muted);font-size:14.5px">Around 60 public badges are on <a href="https://credly.com/users/majeda-shakra" style="color:var(--teal)">Credly</a>.</p>
+    </div>
+  </section>
 
-    <section id="experience" class="page">
-      <h2>Work Experience</h2>
-      <div class="job">
-        <h3>Private Teacher</h3>
-        <p class="date">2018 - 2022</p>
-        <p>
-          Provided personalized teaching services to students, helping them achieve academic success.
-        </p>
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="contact">
+        <a href="mailto:majidayehyashakra@gmail.com">majidayehyashakra@gmail.com</a>
+        <a href="https://instagram.com/shakra_222000">Instagram @shakra_222000</a>
+        <a href="https://github.com/shakra000">github.com/shakra000</a>
+        <a href="https://shakrama.blogspot.com">Blog</a>
       </div>
-      <div class="job">
-        <h3>Teacher</h3>
-        <p class="date">2024 - Present</p>
-        <p>
-          Teaching at the Religious Science Institute, delivering high-quality education to students.
-        </p>
-      </div>
-      <div class="job">
-        <h3>Content Writer</h3>
-        <p class="date">2023 - Present</p>
-        <p>
-          Writing high-quality content for clients on Peopleperhour, ensuring clarity and engagement.
-        </p>
-      </div>
-    </section>
-  </main>
+    </div>
+  </section>
+</main>
 
-  <script src="script.js"></script>
+<footer class="wrap">
+  <span>Majida Shakra, Lebanon</span>
+  <span>Built by hand. Code under the MIT license.</span>
+</footer>
 </body>
 </html>
